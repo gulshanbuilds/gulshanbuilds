@@ -1,16 +1,17 @@
-## Hi there 👋
+![Gulshan Kumar](banner.png)
 
-<!--
-**gulshanbuilds/gulshanbuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Gulshan Kumar
 
-Here are some ideas to get you started:
+16 · AI | Automation | Apps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building something new. I turn ideas into useful products.
+
+## What I build
+- Practical AI tools
+- Local-first apps that respect privacy
+- Automation that saves real time
+
+## Focus
+Clean UX, real-world utility, and products people actually use.
+
+Open to opportunities with teams building the future.
