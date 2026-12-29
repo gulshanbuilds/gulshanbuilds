@@ -1,4 +1,4 @@
-![Gulshan Kumar](banner.png)
+![Gulshan Kumar](banner.png?v=2)
 
 ## Know About Me
 
